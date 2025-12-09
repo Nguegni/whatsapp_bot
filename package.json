@@ -1,0 +1,15 @@
+{
+ "name": "whatsapp-bot",
+ "version": "1.0.0",
+ "main": "src/bot.js",
+ "scripts": {
+ "start": "node src/bot.js",
+ "keep-alive": "node src/keep-alive.js"
+ },
+ "dependencies": {
+ "qrcode-terminal": "^0.12.0",
+ "supabase": "^2.39.0",
+ "whatsapp-web.js": "^1.24.0",
+ "dotenv": "^16.3.1"
+ }
+}
